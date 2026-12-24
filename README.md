@@ -14,7 +14,7 @@
      <a href="https://drive.google.com/drive/folders/1VLENF0ZHetqrbLC875GfOS82SA9bC-Ap">Showcase folder</a></p>
 </div>
 
-> 🇮🇩 **Ringkasan:** Mamatikos adalah website penginapan kapsul dengan landing page beranimasi, form reservasi, login email dan Google, portal member (booking dan poin keanggotaan), serta dasbor admin untuk kapsul, tamu, pembayaran, notifikasi dan pengaturan. Akses data dijaga di database: member hanya bisa melihat datanya sendiri, dan aksi admin diperiksa di server.
+> 🇮🇩 **Ringkasan:** Mamatikos adalah website penginapan kapsul dengan landing page beranimasi, form reservasi (demo), login email dan Google, portal member (booking dan poin keanggotaan), serta dasbor admin untuk kapsul, tamu, pembayaran, notifikasi dan pengaturan. Akses data dijaga di database: member hanya bisa melihat datanya sendiri, dan aksi admin diperiksa di server.
 
 <p align="center"><img src="assets/promo.gif" alt="Mamatikos promo" width="760" /></p>
 
@@ -34,7 +34,7 @@ a member portal, an admin dashboard and the database rules that keep each guest'
 ## Features
 
 - **Animated landing page** — GSAP scroll animations, smooth scrolling and a capsule gallery.
-- **Reservations** — step-by-step reservation form and WhatsApp contact.
+- **Reservation form (demo)** — pick a capsule and dates, then continue by WhatsApp or email; the form does not save a booking.
 - **Sign-in** — email and Google.
 - **Member portal** — upcoming and past bookings, loyalty tier and points.
 - **Admin dashboard** — capsules, guests, payments, notifications and site settings.
