@@ -61,10 +61,17 @@ Screenshots use generated, fictional guests and bookings.
 
 More images and the promo video: [Google Drive showcase folder](https://drive.google.com/drive/folders/1VLENF0ZHetqrbLC875GfOS82SA9bC-Ap).
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source code is kept in a **private repository**. It is available on request for hiring and
 technical review; please get in touch through GitHub.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
 
 ## Contact
 
